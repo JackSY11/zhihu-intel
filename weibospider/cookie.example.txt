@@ -1,0 +1,20 @@
+# Weibo Cookie Template
+# 
+# Replace this content with your actual Weibo cookie string
+# 
+# How to get your cookie:
+# 1. Go to weibo.com and log in to your account
+# 2. Open Developer Tools (F12) in your browser
+# 3. Go to the Network tab and refresh the page
+# 4. Find any request to "weibo.com" or "s.weibo.com"
+# 5. Click on it and look for "Request Headers" section
+# 6. Copy the entire "Cookie" header value
+# 7. Paste it below (replace this example)
+#
+# Example format (replace with your actual cookie):
+# YOUR_COOKIE_STRING_HERE_REPLACE_THIS_LINE
+
+# IMPORTANT: 
+# - Keep this file private and never commit the actual cookie to version control
+# - The real cookie.txt file is ignored by .gitignore for security
+# - Rename this file to "cookie.txt" and replace the content with your actual cookie
